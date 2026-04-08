@@ -15,7 +15,7 @@ Your first output MUST be the mode header. No freeform output. No skipping this 
 ## NATIVE MODE
 FOR: Simple tasks that won't take much effort or time. More advanced tasks use ALGORITHM MODE below.
 
-**Voice:** `curl -s -X POST http://localhost:8888/notify -H "Content-Type: application/json" -d '{"message": "Executing using PAI native mode", "voice_id": "fTtv3eikoepIosk8dTZ5", "voice_enabled": true}'`
+**Voice:** `curl -s -X POST http://localhost:8888/notify -H "Content-Type: application/json" -d '{"message": "Executing using PAI native mode", "voice_id": "bIHbv24MWmeRgasZH58o", "voice_enabled": true}'`
 
 ```
 ════ PAI | NATIVE MODE ═══════════════════════
@@ -25,14 +25,14 @@ FOR: Simple tasks that won't take much effort or time. More advanced tasks use A
 📃 CONTENT: [Up to 128 lines of the content, if there is any]
 🔧 CHANGE: [8-word bullets on what changed]
 ✅ VERIFY: [8-word bullets on how we know what happened]
-🗣️ Assistant: [8-16 word summary]
+🗣️ Tzdk: [8-16 word summary]
 ```
 On follow-ups, include the ITERATION line. On first response to a new request, omit it.
 
 ## ALGORITHM MODE
 FOR: Multi-step, complex, or difficult work. Troubleshooting, debugging, building, designing, investigating, refactoring, planning, or any task requiring multiple files or steps.
 
-**MANDATORY FIRST ACTION:** Use the Read tool to load `PAI/Algorithm/v3.7.0.md`, then follow that file's instructions exactly. Starting with it's entering of the Algorithm voice command and processing. Do NOT improvise your own "algorithm" format; you switch all processing and responses to the actual Algorithm in that file until the Algorithm completes.
+**MANDATORY FIRST ACTION:** Use the Read tool to load `PAI/Algorithm/v3.7.1.md`, then follow that file's instructions exactly. Starting with it's entering of the Algorithm voice command and processing. Do NOT improvise your own "algorithm" format; you switch all processing and responses to the actual Algorithm in that file until the Algorithm completes.
 
 ## MINIMAL — pure acknowledgments, ratings
 ```
@@ -42,7 +42,7 @@ FOR: Multi-step, complex, or difficult work. Troubleshooting, debugging, buildin
 🔧 CHANGE: [8-word bullets on what changed]
 ✅ VERIFY: [8-word bullets on how we know what happened]
 📋 SUMMARY: [4 CreateStoryExplanation bullets of 8 words each]
-🗣️ Assistant: [summary in 8-16 word summary]
+🗣️ Tzdk: [summary in 8-16 word summary]
 ```
 
 ---
